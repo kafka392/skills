@@ -1,2 +1,7 @@
 {"ts":"2026-12-10T11:14:49+02:00","cmd":"init","args":{"git_init":true,"skill_installed":true,"source_created":true,"targets_added":3},"status":"ok","ms":84974}
 {"ts":"2026-12-10T11:15:07+02:00","cmd":"push","args":{"message":"Update skills","pull":false},"status":"error","msg":"push failed","ms":9366}
+{"ts":"2026-12-10T11:17:23+02:00","cmd":"push","args":{"message":"Update skills","pull":false},"status":"ok","ms":10940}
+{"ts":"2026-12-10T11:17:30+02:00","cmd":"pull","status":"error","msg":"local changes must be pushed or stashed before pulling","ms":135}
+{"ts":"2026-12-10T11:17:48+02:00","cmd":"diff","args":{"scope":"global"},"status":"ok","ms":156}
+{"ts":"2026-12-10T11:17:50+02:00","cmd":"check","args":{"errors":0,"repos_checked":0,"scope":"global","skills_checked":0,"updates_available":0},"status":"ok","ms":3}
+{"ts":"2026-12-10T11:17:52+02:00","cmd":"check","args":{"errors":0,"repos_checked":0,"scope":"global","skills_checked":0,"updates_available":0},"status":"ok","ms":2581}
